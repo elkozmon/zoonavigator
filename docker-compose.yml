@@ -16,7 +16,7 @@ services:
     restart: unless-stopped
 
   zookeeper:
-    image: zookeeper:3.9
+    image: zookeeper:3.10
     ports:
       - "2181:2181"
     restart: unless-stopped
